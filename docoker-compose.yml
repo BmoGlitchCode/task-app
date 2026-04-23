@@ -1,10 +1,10 @@
 # The name of the Docker Compose environment.
-name: devtiro-build-task-app
+name: bmo-build-task-app
 services:
   # The UI service.
   ui:
   # The UI Docker image, hosted on GitHub.
-    image: ghcr.io/devtiro/devtiro-build-task-app:latest
+    image: bmocode/task-frontend:latest
     ports:
       # Make the UI available on http:^/localhost:3000
       - "3000:3000"
